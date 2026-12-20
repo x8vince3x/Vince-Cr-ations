@@ -196,3 +196,15 @@ body{background:var(--paper);color:var(--ink)}
 @keyframes art-breathe{50%{opacity:.55}}
 @media(max-width:650px){.hero{display:flex;gap:14px}.hero-art{width:150px;align-self:flex-end;margin-top:-8px}.art-caption{font-size:7px}.hero::before{background:linear-gradient(90deg,rgba(26,39,35,.76),rgba(26,39,35,.38))}}
 @media(prefers-reduced-motion:reduce){.hero-art *{animation:none!important}}
+
+/* Page des tarifs */
+.pricing-page-intro{padding:80px 0 25px}
+.pricing-page-intro h1{font:500 clamp(42px,5vw,68px)/1.08 var(--display);letter-spacing:-.055em;margin:0;color:var(--ink)}
+.pricing-page-intro h1 em{font-style:normal;color:var(--accent)}
+.pricing-page-intro>p:last-child{max-width:620px;color:var(--muted);font-size:17px}
+.pricing-detail{padding-top:30px;padding-bottom:20px}
+.pricing-detail .price-card{min-height:440px}
+.pricing-detail .price-desc{font-size:14px;min-height:65px}
+.pricing-detail .price-card li{font-size:13px}
+.pricing-detail .price-link{font-size:13px}
+@media(max-width:650px){.pricing-page-intro{padding:45px 0 15px}.pricing-detail .price-card{min-height:390px}}
