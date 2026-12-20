@@ -208,3 +208,18 @@ body{background:var(--paper);color:var(--ink)}
 .pricing-detail .price-card li{font-size:13px}
 .pricing-detail .price-link{font-size:13px}
 @media(max-width:650px){.pricing-page-intro{padding:45px 0 15px}.pricing-detail .price-card{min-height:390px}}
+
+/* Réalisations */
+.portfolio-wrap{padding-top:76px;padding-bottom:80px}
+.portfolio-wrap .work-copy{margin-bottom:28px}
+.portfolio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.portfolio-card{border:1px solid #52635c;background:#344844;border-radius:16px;overflow:hidden}
+.portfolio-preview{height:180px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;color:#f5f2e9;background:linear-gradient(135deg,#668779,#344b43)}
+.portfolio-preview span{font:500 66px/1 var(--display);letter-spacing:-.08em}
+.portfolio-preview small{font:600 10px var(--display);letter-spacing:.18em}
+.portfolio-sandra{background:linear-gradient(135deg,#ab8c83,#6c555a)}
+.portfolio-content{padding:24px 26px 28px}
+.portfolio-content h3{font:500 25px var(--display);margin:8px 0;color:#f5f2e9}
+.portfolio-content>p:not(.summary-label){color:#d1dad2;font-size:14px;min-height:44px}
+.portfolio-content .button-light{margin-top:8px}
+@media(max-width:650px){.portfolio-grid{grid-template-columns:1fr}.portfolio-wrap{padding-top:54px;padding-bottom:58px}.portfolio-preview{height:140px}}
