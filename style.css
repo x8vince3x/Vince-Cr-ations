@@ -223,3 +223,8 @@ body{background:var(--paper);color:var(--ink)}
 .portfolio-content>p:not(.summary-label){color:#d1dad2;font-size:14px;min-height:44px}
 .portfolio-content .button-light{margin-top:8px}
 @media(max-width:650px){.portfolio-grid{grid-template-columns:1fr}.portfolio-wrap{padding-top:54px;padding-bottom:58px}.portfolio-preview{height:140px}}
+
+/* Aperçu du salon dans les réalisations */
+.portfolio-sandra{position:relative;overflow:hidden;isolation:isolate;background:#d3b18e}
+.portfolio-salon-art{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.portfolio-art-label{position:absolute;bottom:12px;left:14px;z-index:1;background:#fff3df;color:#65472e;border:1px solid #c5a17a;border-radius:20px;padding:5px 11px;font:700 10px/1.3 var(--display,system-ui)!important;letter-spacing:.13em!important}
