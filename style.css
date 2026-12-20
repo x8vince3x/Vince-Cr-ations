@@ -179,3 +179,20 @@ body{background:var(--paper);color:var(--ink)}
 .commitment-item p{margin:0;color:#6c7770;font-size:9px;line-height:1.55}
 @media(max-width:850px){.commitments-section{width:90%}.commitments-card{grid-template-columns:1fr;gap:18px}.commitments-intro{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:20px}.commitments-intro .eyebrow,.commitments-intro h2{grid-column:1}.commitments-intro h2{font-size:23px}.commitments-signoff{grid-column:2;grid-row:1/3;margin:0}}
 @media(max-width:650px){.hero{grid-template-columns:1fr}.commitments-section{padding:28px 0 20px}.commitments-card{padding:21px 18px;border-radius:14px}.commitments-intro{display:block}.commitments-intro h2{font-size:22px}.commitments-signoff{margin-top:13px}.commitments-grid{grid-template-columns:1fr;gap:8px}.commitment-item{min-height:0;padding:13px}.commitment-index{margin-bottom:7px}}
+
+/* Mouvement léger dans la bannière */
+.hero{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:24px}
+.hero::before{background:linear-gradient(90deg,rgba(26,39,35,.79),rgba(26,39,35,.34) 58%,rgba(26,39,35,.08)),radial-gradient(ellipse 420px 340px at var(--pointer-x,72%) var(--pointer-y,42%),rgba(210,231,216,.18),transparent 74%)}
+.hero-art{position:relative;z-index:1;justify-self:end;width:min(100%,320px);display:grid;place-items:center;pointer-events:none;color:#edf5eb;filter:drop-shadow(0 2px 8px rgba(22,35,29,.5))}
+.hero-art svg{width:100%;overflow:visible}
+.hero-art .orbit{stroke:currentColor;stroke-width:1;opacity:.65}
+.hero-art .orbit-dashed{stroke-dasharray:3 7}
+.hero-art .orbit-spin,.hero-art .orbit-spin-reverse{fill:currentColor;transform-origin:180px 180px}
+.hero-art .orbit-spin{animation:orbit-turn 32s linear infinite}
+.hero-art .orbit-spin-reverse{animation:orbit-turn 24s linear infinite reverse}
+.hero-art .art-center{stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;animation:art-breathe 5s ease-in-out infinite}
+.art-caption{font:600 9px var(--display);letter-spacing:.18em;margin-top:-8px}
+@keyframes orbit-turn{to{transform:rotate(360deg)}}
+@keyframes art-breathe{50%{opacity:.55}}
+@media(max-width:650px){.hero{display:flex;gap:14px}.hero-art{width:150px;align-self:flex-end;margin-top:-8px}.art-caption{font-size:7px}.hero::before{background:linear-gradient(90deg,rgba(26,39,35,.76),rgba(26,39,35,.38))}}
+@media(prefers-reduced-motion:reduce){.hero-art *{animation:none!important}}
